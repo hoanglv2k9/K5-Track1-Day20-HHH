@@ -2,4 +2,7 @@
 
 | Chặng | Dùng AI để làm gì (công cụ, model) | AI sai, hời hợt hoặc bỏ sót ở đâu | Chúng tôi tự sửa hay tự quyết lại điều gì |
 |---|---|---|---|
-| | | | |
+| Chặng 1 (Hoàng) | Dùng Antigravity chạy Python thống kê phân bố ngày/giờ trong `02_app_sessions.csv` và `04_video_events.csv`, đối chiếu với `data-dictionary.md` để trình bày bảng dấu vết & kết luận nhịp trong `work/1-product.md` | Nếu chỉ dựa vào `data-dictionary.md` (30/11) sẽ bỏ sót các tính năng mới phát hành trên app hiện tại (Chuỗi ngày học, Ghi chú của bạn, Nhập giọng nói) | Tự đối chiếu giao diện trực tiếp trên `preclass-online.com` với bản xuất 30/11 để ghi nhận rõ độ lệch, và tự kiểm tra lại kết luận nhịp theo ngày học (`ngay_hoc`) thay vì chỉ nhìn tổng sự kiện |
+| Chặng 2 – Bước 2–4 (Hoàng) | Dùng Antigravity viết script Python (chỉ đọc `data/`, không sửa file gốc) để kiểm tra phân bố `nhom_lop`, tính 2 phương án cho 5 ngã rẽ N1–N5, trích ngẫu nhiên 10 cặp `(ma_hv, video)` (`seed=42`) để kiểm tay và tính số đối chiếu với câu trả lời thô của AI | Cách tính mặc định nhanh kiểu AI (chưa qua 5 ngã rẽ) bỏ qua việc lọc `dev`/`(không ghi)`, dùng `video_ended` bị dính 61 cặp tua thẳng tới cuối, và gộp 25,7% tin bấm nút tự điền vào tỷ lệ dùng AI | Tự chọn luật chặt chẽ ở cả 5 ngã rẽ (lọc 79 TK, chuẩn hóa khung chung `06/10`, gộp đoạn trùng ≥ 80%, mẫu số `≥ 17/11` cho Sổ hiểu bài, đếm ngày hoạt động thay cho `session_started`) và đọc tay phát hiện ca `#4 HV5B3DD6` chuyển tab 39 lần dù phát đủ 100% |
+| Chặng 2 – Bước 1 & Chặng 3 (Hiếu) | *(TODO: Hiếu cập nhật)* | | |
+| Chặng 2 – Bước 5 & Chặng 4 (Huy) | *(TODO: Huy cập nhật)* | | |
