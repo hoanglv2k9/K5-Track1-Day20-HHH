@@ -34,7 +34,7 @@ T01791,bam_nut,khai_niem
 T01898,neu_y_rieng,thao_luan_ban_AI
 T01524,bam_nut,khai_niem
 T02031,coc_loc,xa_giao_khac
-T00251,ngoai_bai,xa_giao_khac
+T00251,ngoai_bai,lien_he_lop
 T00904,tu_hoi,khai_niem
 T01762,bam_nut,khai_niem
 T01059,hoi_sau,ung_dung_vi_du
@@ -62,17 +62,17 @@ T01784,bam_nut,khai_niem
 T00132,tu_hoi,dinh_huong_noi_dung
 T00925,bam_nut,khai_niem
 T00316,ngoai_bai,xa_giao_khac
-T00247,ngoai_bai,xa_giao_khac
+T00247,ngoai_bai,lien_he_lop
 T01829,tu_hoi,khai_niem
 T01276,neu_y_rieng,thao_luan_ban_AI
-T00025,ngoai_bai,xa_giao_khac
+T00025,ngoai_bai,lien_he_lop
 T00148,tu_hoi,khai_niem
 T01958,tu_hoi,khai_niem
 T01603,bam_nut,khai_niem
 T01520,bam_nut,khai_niem
 T01065,dap_ngan,thao_luan_ban_AI
 T00804,tu_hoi,khai_niem
-T00318,coc_loc,xa_giao_khac
+T00319,dap_ngan,thao_luan_ban_AI
 T00208,ngoai_bai,thao_luan_ban_AI
 T00964,bam_nut,khai_niem
 T00406,tu_hoi,khai_niem
@@ -165,7 +165,7 @@ T01750,tu_hoi,khai_niem
 T00708,bam_nut,khai_niem
 T00363,tu_hoi,lam_bai
 T00802,bam_nut,khai_niem
-T00017,tu_hoi,khai_niem
+T00016,coc_loc,xa_giao_khac
 T02059,tu_hoi,dinh_huong_noi_dung
 T01948,ngoai_bai,xa_giao_khac
 T00626,bam_nut,khai_niem
@@ -283,7 +283,7 @@ T01073,tu_hoi,khai_niem
 T00796,tu_hoi,khai_niem
 T00093,tu_hoi,dinh_huong_noi_dung
 T01026,tu_hoi,khai_niem
-T01334,ngoai_bai,xa_giao_khac
+T01334,ngoai_bai,lien_he_lop
 T00292,ngoai_bai,thao_luan_ban_AI
 T00791,bam_nut,khai_niem
 T01540,bam_nut,khai_niem

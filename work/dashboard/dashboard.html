@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Preclass Product Metrics Dashboard · Nhóm HHH</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 24px; background: #f8fafc; color: #0f172a; }
+    h1, h2 { margin: 0 0 12px; }
+    .sub { color: #475569; margin-bottom: 20px; font-size: 14px; }
+    .grid-6 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 24px; }
+    .card { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 14px; }
+    .card .k { font-size: 13px; color: #475569; font-weight: 600; }
+    .card .v { font-size: 24px; font-weight: 700; margin: 6px 0; color: #1e40af; }
+    .card .d { font-size: 12px; color: #64748b; }
+    table { width: 100%; border-collapse: collapse; background: #fff; margin-bottom: 24px; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; }
+    th { background: #f1f5f9; }
+    img { max-width: 100%; border: 1px solid #cbd5e1; border-radius: 8px; margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+  <h1>Preclass Product Metrics Dashboard</h1>
+  <div class="sub">Dữ liệu đã lọc 79 TK test/UAT/nội bộ (còn 2.036 học viên thật) · Khung thời gian chung &ge; 06/10/2026 (n = 589 người hoạt động) · Sổ hiểu bài tính từ 17/11/2026 (n = 314).</div>
+
+  <h2>A. Tổng quan (6 thẻ KPI)</h2>
+  <div class="grid-6">
+    <div class="card"><div class="k">Học viên hoạt động (&ge; 06/10)</div><div class="v">589 / 2.036 (28,9%)</div><div class="d">Output · 66,9% TK chưa từng mở app toàn kỳ</div></div>
+    <div class="card"><div class="k">Tỷ lệ xem hết video (&ge; 80% gộp đoạn)</div><div class="v">42,5% (2.095 / 4.931 cặp)</div><div class="d">Outcome · 208/584 người xem &ge; 1 video (35,6%)</div></div>
+    <div class="card"><div class="k">Tỷ lệ quay lại (&ge; 2 ngày hoạt động)</div><div class="v">67,9% (400 / 589)</div><div class="d">Outcome · Đếm ngày thực (vs 55,5% theo phiên)</div></div>
+    <div class="card"><div class="k">Tự gõ hỏi/đáp AI (bỏ tin bấm nút)</div><div class="v">29,7% (175 / 589)</div><div class="d">Output · Gồm bấm nút là 205/589 (34,8%)</div></div>
+    <div class="card"><div class="k">Viết Sổ hiểu bài (&ge; 1 ý, từ 17/11)</div><div class="v">8,0% (25 / 314)</div><div class="d">Outcome · Mở tab: 113/314 (36,0%); 16/25 viết lại &ge; 2 lần</div></div>
+    <div class="card"><div class="k">Nhóm Học chủ động (Pro User)</div><div class="v">8,7% (51 / 589)</div><div class="d">Outcome · Hoàn thành TB 13,6 video, 88,2% xem hết &ge; 1 video</div></div>
+  </div>
+
+  <h2>Ảnh trực quan toàn bộ Dashboard (A · B · C)</h2>
+  <img src="dashboard.png" alt="Preclass Dashboard" />
+
+  <h2>B. Bảng tổng hợp theo 3 tính năng</h2>
+  <table>
+    <thead><tr><th>Mốc % video đã phát (gộp đoạn)</th><th>0%</th><th>&ge;10%</th><th>&ge;20%</th><th>&ge;30%</th><th>&ge;40%</th><th>&ge;50%</th><th>&ge;60%</th><th>&ge;70%</th><th>&ge;80%</th><th>&ge;90%</th><th>100%</th></tr></thead>
+    <tbody>
+      <tr><td>Số cặp (ma_hv, video)</td><td>4.931</td><td>2.622</td><td>2.483</td><td>2.400</td><td>2.330</td><td>2.256</td><td>2.196</td><td>2.144</td><td>2.095</td><td>2.032</td><td>1.851</td></tr>
+      <tr><td>Tỷ lệ (%)</td><td>100,0%</td><td>53,2%</td><td>50,4%</td><td>48,7%</td><td>47,3%</td><td>45,8%</td><td>44,5%</td><td>43,5%</td><td>42,5%</td><td>41,2%</td><td>37,5%</td></tr>
+    </tbody>
+  </table>
+
+  <h2>C. Bảng phân nhóm người dùng (n = 589, khung &ge; 06/10)</h2>
+  <table>
+    <thead><tr><th>Nhóm</th><th>Số người</th><th>%</th><th>TB ngày hoạt động</th><th>TB video xem hết (% &ge;1)</th><th>TB tin AI tự viết (% &ge;1)</th><th>TB reply bạn học AI</th><th>Người viết Sổ hiểu bài (%)</th></tr></thead>
+    <tbody>
+      <tr><td>Ghé qua</td><td>283</td><td>48,0%</td><td>1,4</td><td>0,1 (5,7%)</td><td>0,6 (16,3%)</td><td>0,0</td><td>4 (1,4%)</td></tr>
+      <tr><td>Học đều</td><td>255</td><td>43,3%</td><td>5,0</td><td>5,4 (57,6%)</td><td>1,0 (31,0%)</td><td>0,1</td><td>12 (4,7%)</td></tr>
+      <tr><td>Học chủ động (Pro user)</td><td>51</td><td>8,7%</td><td>7,9</td><td>13,6 (88,2%)</td><td>13,4 (98,0%)</td><td>2,7</td><td>9 (17,6%)</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>
