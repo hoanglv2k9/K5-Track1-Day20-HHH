@@ -24,14 +24,13 @@ for old, new, label_a, label_b in [
 lab.to_csv(out + "labels.csv", index=False)
 m30 = load(d + "model30_raw.txt"); m30.to_csv(d + "model30.csv", index=False)
 print(lab.nhan_A.value_counts(normalize=True).round(3).to_string()); print(lab.nhan_B.value_counts(normalize=True).round(3).to_string())
-h = pd.read_csv("data/hand_label_sheet.csv", keep_default_na=False).sort_values("stt")
+h = pd.read_csv(out + "hand-labels.csv", keep_default_na=False).sort_values("stt")
 raters = [name for name in h.columns if name.startswith("nhan_nguoi_")]
 if h.stt.tolist() != list(range(1, 31)) or h.ma_tin.duplicated().any() or set(h.ma_tin) != set(m30.ma_tin):
     raise ValueError("Kiểm lại STT và mã tin trên phiếu 30 tin.")
 for col in [*raters, "nhan_chot"]:
     if not h[col].isin(["", *A.values()]).all():
         raise ValueError(f"Nhãn ngoài bộ A trong {col}")
-h[["stt", "ma_tin", *raters, "nhan_chot", "ghi_chu"]].to_csv(out + "hand-labels.csv", index=False)
 for left, right in combinations(raters, 2):
     complete = h[left].ne("") & h[right].ne("")
     if complete.all():
