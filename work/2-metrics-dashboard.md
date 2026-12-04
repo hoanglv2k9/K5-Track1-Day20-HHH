@@ -2,28 +2,25 @@
 
 ## Bộ metric (Bước 1)
 
-> *(Phần phụ trách chính của Đỗ Minh Hiếu – Issue #3)*
+Nhóm dùng chung cửa sổ 06/10–30/11 và luật xem hết ở N3. Một người mở lại cùng video vẫn tính là một cặp. Với chỉ số theo tuần, một người học nhiều bài cũng chỉ tính một lần.
 
-| # | Metric | Định nghĩa | Tính từ file và cột nào | Output hay outcome | Vì sao chọn |
-|---|---|---|---|---|---|
-| 1 | | | | | |
+| Metric | Cách tính | File và cột | Loại | Vì sao đo |
+|---|---|---|---|---|
+| Activation trong 7 ngày | Trong số người có đủ 7 ngày quan sát từ lần đầu xuất hiện trong khung chung, bao nhiêu người xem hết video đầu tiên trong 7 ngày đó? Mốc hoàn thành là lần ghi đoạn xem đầu tiên đưa tổng độ phủ lên 80%. | 02/04/05/08: `ma_hv`, `thoi_diem_vn`; 03: `do_dai_giay`; 04: `video`, `cac_doan_da_xem` | Outcome gần đúng | Có người được tạo tài khoản từ trước khi lớp bắt đầu. Đếm từ lần học đầu hợp lý hơn. |
+| Tỷ lệ cặp xem hết | 2.095/4.931 cặp người × video có độ dài hợp lệ đạt 80% sau khi gộp các đoạn trùng. | 03–04: `video`, `ma_hv`, `su_kien`, `cac_doan_da_xem`, `do_dai_giay` | Outcome gần đúng | Cho biết người học đã đi qua bao nhiêu nội dung. |
+| Tỷ lệ tự hỏi AI | 175/589 người hoạt động có ít nhất một tin ngoài hai mẫu nút tự điền. | 05: `ma_hv`, `cau_hoc_vien_viet`, `thoi_diem_vn`; mẫu số theo N2 | Output | Đo mức dùng trợ giảng. Một câu tự gõ vẫn có thể chỉ là lời chào. |
+| Tỷ lệ viết Sổ | 25/314 người hoạt động từ 17/11 có ít nhất một ý đã viết. | 07: `ma_hv`, `hoc_vien_viet`, `tao_luc_vn`; mẫu số theo N4 | Outcome gần đúng | Đây là lúc người học thử diễn đạt lại bài bằng lời mình. |
+| Retention tuần 1 và 2 | Tỷ lệ người đã activation quay lại xem hết ít nhất một video trong tuần đích. | 03–04, cùng luật độ phủ và thời điểm đạt ngưỡng như activation | Outcome gần đúng | Tách việc quay lại học khỏi việc mở lại tab. |
+| North Star theo tuần | Số người vừa xem hết một video vừa viết ít nhất một ý trong Sổ hoặc hỏi sâu/nêu ý riêng về cùng ngày học trong tuần đó. Đo từ 17/11. | 03–05, 07: `ma_hv`, `ngay_hoc`, thời điểm, độ phủ, `ma_tin` nối nhãn A | Outcome gần đúng | Ghép dấu vết xem và tự diễn đạt. Hiện mới gắn nhãn một mẫu chat nên số đếm qua nhánh AI chỉ là cận dưới. |
+| Tỷ lệ tin do nút điền | 526/1.636 tin trong khung chung khớp mẫu nút. Theo dõi cùng tỷ lệ tự hỏi AI. | 05: `cau_hoc_vien_viet`, `thoi_diem_vn`, `ma_hv` | Output, chỉ số canh chừng | Nút dễ bấm có thể làm lượng chat tăng dù người học ít đặt câu hỏi hơn. |
 
-**Activation:** sự kiện bắt đầu · sự kiện activation · khung thời gian
-
-**Retention (6 thành phần):**
-1. Ai:
-2. Mốc bắt đầu:
-3. Hành vi tính là quay lại:
-4. Nhịp:
-5. Kỳ đo:
-6. Mẫu số:
-
-**North Star:** · **Chỉ báo sớm:** · **Chỉ số canh chừng:**
+**Retention.** (1) Lấy học viên thật đạt activation trong 7 ngày. (2) Tuần đạt activation là tuần 0. (3) Quay lại khi xem hết thêm một video, ghi nhận ở thời điểm lần đầu đạt ngưỡng của cặp. (4) Tuần tính từ thứ Hai đến Chủ nhật theo giờ Việt Nam. (5) Đo riêng tuần 1 và tuần 2. (6) Mẫu số từng kỳ chỉ gồm người có trọn tuần đích trước khi log kết thúc ngày 30/11. Vì thế tỷ lệ 400/589 quay lại vào hai ngày khác nhau trên dashboard trả lời một câu hỏi riêng.
 
 ## Ba giả thuyết
-1. Người học … thì … nhiều hơn, vì ….
-2.
-3.
+
+1. Trong những cặp đã xem qua 10% đầu, hơn một nửa sẽ xem tới 80%. Nếu đúng, 30 giây đầu đáng xem lại trước tiên.
+2. Tin bấm nút chiếm hơn một nửa số tin gửi trợ giảng trong khung chung. Nếu đúng, tổng số tin sẽ chủ yếu phản ánh vị trí đặt nút.
+3. Dưới một nửa số người mở Sổ bắt đầu viết, nhưng hơn một nửa số người viết quay lại xin nhận xét lần hai cho ít nhất một ý. Bước khó có thể nằm ở lúc bắt đầu viết.
 
 ---
 
@@ -125,7 +122,7 @@ Lấy ngẫu nhiên 10 cặp `(ma_hv, video)` hợp lệ từ tập đã lọc (
 
 ### B. Theo tính năng
 - **Video (đường bỏ dở 0–100% trên 4.931 cặp):** Tụt dốc mạnh nhất ngay trong **10% đầu tiên** — từ 100,0% (4.931 cặp) rơi thẳng xuống **53,2%** (2.622 cặp). Tuy nhiên, một khi đã vượt qua mốc 10%, đường cong gần như phẳng: **79,9%** số cặp qua 10% (`2.095 / 2.622`) xem trọn tới ≥ 80% (và 37,5% đạt 100%).
-- **Trợ giảng AI (scatter theo vị trí video & `ngay_hoc`, khung `≥ 06/10`, 1.636 tin):** Đã tách rõ **526 tin bấm nút (32,2%)** và **1.110 tin tự viết (67,8%)** (`1.446 question`, `167 reply`, `23 mention`). Tin nhắn tập trung dày nhất ở `ngay_hoc 1` (496 tin), `4` (208), `3` (176), `2` (140), `5` (124); vị trí hỏi dồn ở phút thứ 1–5 của video (**trung vị 166 giây**, Q1 = 81s, Q3 = 210s; 903/1.321 tin có tọa độ rơi vào khoảng 60–300 giây). *(Lưu ý: sẽ đối chiếu thêm phân bố nhãn A/B sau khi Hiếu hoàn tất Chặng 3).*
+- **Trợ giảng AI (scatter theo vị trí video & `ngay_hoc`, khung `≥ 06/10`, 1.636 tin):** Đã tách rõ **526 tin bấm nút (32,2%)** và **1.110 tin tự viết (67,8%)** (`1.446 question`, `167 reply`, `23 mention`). Tin nhắn tập trung dày nhất ở `ngay_hoc 1` (496 tin), `4` (208), `3` (176), `2` (140), `5` (124); vị trí hỏi dồn ở phút thứ 1–5 của video (**trung vị 166 giây**, Q1 = 81s, Q3 = 210s; 903/1.321 tin có tọa độ rơi vào khoảng 60–300 giây). Trên mẫu 300 tin toàn kỳ, model gắn 91 tin `bam_nut` (30,3%). Mẫu này khác khung 1.636 tin trên dashboard, nên chênh lệch chưa cho biết luật chuỗi bỏ sót bao nhiêu tin.
 - **Sổ hiểu bài (theo ngày từ `17/11` đến `30/11`):** Số người mở tab duy trì 4–11 người/ngày và tăng vọt ngày `27/11` (**45 người mở**, 9 người nhờ nhận xét, 7 người viết lại ≥ 2 lần). Tổng cộng 113 người mở tab nhưng chỉ **25 người viết (22,1% chuyển đổi từ mở sang viết)**; điểm sáng là **16/25 người viết (64,0%)** đã chỉnh sửa và nhờ Snoop nhận xét từ 2 lần trở lên (tổng 101 ý, 5 lượt ôn tập `on_tap`).
 
 ### C. Phân nhóm người dùng (điền ở Chặng 4)
@@ -139,4 +136,4 @@ Chia 589 người hoạt động khung chung `≥ 06/10` thành 3 nhóm: **Ghé 
 | 2 | **32,2% tin nhắn AI trong khung `≥ 06/10` (526/1.636 tin) là tin bấm nút tự điền**, và tin tự hỏi dồn vào đoạn giữa video (60–300s, trung vị 166s) ở các ngày đầu (`ngay_hoc 1–5`). | Nút bấm giải thích slide/câu sai giúp giảm rào cản bắt đầu, nhưng nếu đếm chung sẽ làm ảo hóa mức độ chủ động; điểm nghẽn kiến thức tập trung mạnh ở các bài nền tảng đầu khoá. | Luôn tách riêng tin `bam_nut` trên dashboard; rà soát lại các slide ở mốc 1–5 phút của `ngay_hoc 1–4` để làm rõ ví dụ ngay trong bài giảng. |
 | 3 | **Sổ hiểu bài có tỷ lệ chuyển đổi mở → viết thấp (25/113 = 22,1%, tương đương 8,0% trên 314 người hoạt động từ 17/11)**, nhưng **64,0% người đã viết (16/25) sửa lại và nhờ Snoop nhận xét ≥ 2 lần**. | Người học ngại bắt đầu từ ô trống ("blank page friction") hoặc chưa hiểu rõ lợi ích khi vừa ra mắt; nhưng khi đã viết thử và nhận phản hồi chi tiết từ Snoop thì họ thấy hữu ích và chủ động cải thiện câu trả lời. | Thêm gợi ý khung ý ngắn (prompt starter) ngay trong tab Sổ hiểu bài và nhắc mở sổ ngay khi vừa xem hết video (`video_ended`) thay vì để tab bị động. |
 
-Giả thuyết ở Bước 1 được kiểm: đúng, sai, hay chưa đủ data?
+**Đối chiếu giả thuyết.** H1 đúng trên các cặp quan sát được (2.095/2.622 = 79,9%). H2 sai theo luật nhận diện hai mẫu nút (526/1.636 = 32,2%). H3 phù hợp với hai tỷ lệ 25/113 và 16/25. Log chưa cho biết vì sao người mở Sổ dừng trước khi viết.
