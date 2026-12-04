@@ -1,0 +1,113 @@
+{
+ "N1": {
+  "tk_tong": 2115,
+  "giu_main": 2036,
+  "giu_alt": 2110,
+  "active_win_main": 588,
+  "active_win_altfilter": 595,
+  "msg_main": 2049,
+  "msg_alt": 2079,
+  "tk_khong_dau_vet": 1362
+ },
+ "N2": {
+  "active_window_07-10_30-11": 588,
+  "active_toan_bo_data": 674,
+  "chi_co_chat_khong_session": 73
+ },
+ "N3": {
+  "cap_nguoi_video": 4931,
+  "pct_xem_het_luat_doan>=90": 41.2,
+  "pct_xem_het_video_ended": 40.1,
+  "pct_xem_het_cong_tho>=90 (tinh trung)": 42.4,
+  "ended_nhung_doan<50%": 61,
+  "luot_mo": 9661,
+  "nguoi_co_>=1_video_xem_het": 196
+ },
+ "N4": {
+  "mo_so": 113,
+  "viet>=1": 25,
+  "active_tu_17_11": 314,
+  "pct_viet/active_sau_17_11": 8.0,
+  "pct_mo/active_sau_17_11": 36.0,
+  "pct_viet/tong_tk": 1.2,
+  "nho_nhan_xet>=2_lan": 36,
+  "so_y": 101
+ },
+ "N5": {
+  "pct_quay_lai_>=2_ngay": 67.7,
+  "pct_quay_lai_>=2_phien": 55.6,
+  "trung_vi_ngay": 2.0
+ },
+ "retention": {
+  "tuan1": "67/194 = 34.5%",
+  "tuan2": "33/174 = 19.0%"
+ },
+ "activation": "165/588 = 28.1%",
+ "north_star_weekly": {
+  "2026-10-05/2026-10-11": 1,
+  "2026-10-12/2026-10-18": 19,
+  "2026-10-19/2026-10-25": 3,
+  "2026-10-26/2026-11-01": 2,
+  "2026-11-02/2026-11-08": 16,
+  "2026-11-09/2026-11-15": 144,
+  "2026-11-16/2026-11-22": 104,
+  "2026-11-23/2026-11-29": 90,
+  "2026-11-30/2026-12-06": 4
+ },
+ "AI": {
+  "tin": 2049,
+  "pct_bam_nut": 25.7,
+  "nguoi_tu_viet>=1/active": "175/588 = 29.8%",
+  "nguoi_ke_ca_bam_nut/active": "205/588 = 34.9%",
+  "do_tre_trung_vi_s": 2.4,
+  "pct_tin_hoi_lai(lan>=2)": 11.9
+ },
+ "H1_xem_het_TB": {
+  "dung_AI": 33.3,
+  "khong_AI": 9.9
+ },
+ "segments": [
+  {
+   "seg": "Ghé qua",
+   "nguoi": 302,
+   "ngay_TV": 1.0,
+   "xem_het_TB": 4.3,
+   "video_xem_het_TV": 0.0,
+   "tin_tu_viet_TV": 0.0,
+   "pct_dung_so": 2.0,
+   "pct": 51.4
+  },
+  {
+   "seg": "Học chủ động (pro)",
+   "nguoi": 55,
+   "ngay_TV": 7.0,
+   "xem_het_TB": 47.4,
+   "video_xem_het_TV": 7.0,
+   "tin_tu_viet_TV": 10.0,
+   "pct_dung_so": 23.6,
+   "pct": 9.4
+  },
+  {
+   "seg": "Học đều",
+   "nguoi": 231,
+   "ngay_TV": 4.0,
+   "xem_het_TB": 25.7,
+   "video_xem_het_TV": 1.0,
+   "tin_tu_viet_TV": 0.0,
+   "pct_dung_so": 2.6,
+   "pct": 39.3
+  }
+ ],
+ "pro4": [
+  "HV34D7BF",
+  "HV4BC9CA",
+  "HV6C5012",
+  "HV91EA4D"
+ ],
+ "pro4_nhom": [
+  "AI20K Level 3-4",
+  "AI20K Level 3-4",
+  "AI20K Level 3-4",
+  "AI20K Level 3-4"
+ ]
+}
