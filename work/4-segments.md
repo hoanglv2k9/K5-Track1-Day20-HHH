@@ -15,7 +15,7 @@ Phân nhóm trên **589 người hoạt động trong khung thời gian chung `�
 
 ## So sánh ba tính năng giữa các nhóm
 
-*(Lưu ý tránh vòng lặp: chỉ số `số video xem hết` không dùng để định nghĩa nhóm Pro user, nhưng vẫn cho thấy mức chênh lệch rất rõ giữa 3 nhóm)*
+*(Lưu ý tránh vòng lặp: chỉ số `số video xem hết ≥ 2` chỉ dùng làm một điều kiện tách nhóm Ghé qua và Học đều; riêng nhóm **Học chủ động / Pro user** hoàn toàn không dùng `số video xem hết` để định nghĩa, nên mức chênh lệch từ **5,4 video / 57,6%** ở nhóm Học đều lên **13,6 video / 88,2%** ở Pro user là khác biệt hành vi khách quan)*
 
 | Nhóm | Video (TB video xem hết · % xem hết ≥ 1) | Trợ giảng AI (TB tin tự viết · % tự viết ≥ 1 · TB `reply` bạn học AI) | Sổ hiểu bài (số người viết ≥ 1 ý · % trong nhóm) |
 |---|---|---|---|

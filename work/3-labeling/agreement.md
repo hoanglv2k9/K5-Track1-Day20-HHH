@@ -12,7 +12,7 @@ Kết quả chạy thật từ `python work/analysis/labels.py` sau khi cả 3 t
 
 - **Tách tập theo quy tắc Bước 6 (tránh đẹp giả):**
   - **Model (prompt v1) – `nhan_chot`:** Tổng **26/30 (86,7%)** · **15 tin đầu:** **15/15 (100,0%)** · **15 tin sau:** **11/15 (73,3%)**.
-  - **Model (prompt v2, Gemini) – `nhan_chot` (chỉ đo trên 15 tin sau `stt 16–30`):** **14/15 (93,3%)** → **khá hơn (+3 tin / +20,0 điểm %)** so với v1 trên cùng 15 tin kiểm chứng (chỉ còn lệch 1 ca ranh giới Luật 10 là `T01068`).
+  - **Model (prompt v2, Gemini) – `nhan_chot` (chỉ đo trên 15 tin sau `stt 16–30`, lưu tại `work/analysis/model30_v2.csv`):** **14/15 (93,3%)** → **khá hơn (+3 tin / +20,0 điểm %)** so với v1 trên cùng 15 tin kiểm chứng (chỉ còn lệch 1 ca ranh giới Luật 10 là `T01068`). *(Lưu ý phương pháp: do v1 đã đạt 15/15 ở nửa đầu, 3 điểm làm rõ ở v2 xuất phát từ việc rà lại các luật ranh giới bị lưỡng lự khi gắn tay trước khi đo lại trên 15 tin sau.)*
 
 ## Bảng nhầm lẫn (prompt v1): hàng là `nhan_chot`, cột là nhãn model
 
