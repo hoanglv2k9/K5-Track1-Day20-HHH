@@ -110,27 +110,33 @@ Lấy ngẫu nhiên 10 cặp `(ma_hv, video)` hợp lệ từ tập đã lọc (
 
 > *(Phần phụ trách chính của Nguyễn Quang Huy – Issue #4)*
 
-**Ảnh dashboard:** `dashboard/dashboard.png` · **Nguồn:** link Sheets hoặc Looker Studio (quyền xem), hoặc file trong `dashboard/`
+**Ảnh dashboard:** `dashboard/dashboard.png` · **Nguồn:** `dashboard/dashboard.html`
 
 ### A. Tổng quan (tối đa 6 thẻ)
 
 | Thẻ | Con số | Định nghĩa | Mẫu số | Output hay outcome |
 |---|---|---|---|---|
-| | | | | |
+| 1. Học viên hoạt động (`≥ 06/10`) | **589 (28,9%)** | Số học viên thật có ≥ 1 sự kiện hành vi trong khung chung `≥ 06/10/2026` (so với toàn kỳ `16/09–30/11`: 674/2.036 = 33,1%) | 2.036 tài khoản học viên thật (đã lọc 79 TK test/UAT/nội bộ) | Output |
+| 2. Tỷ lệ xem hết video (`≥ 80%`) | **42,5%** *(2.095 cặp)* · **35,6%** *(208 người)* | Cặp `(ma_hv, video)` có tổng thời lượng thực phát sau gộp đoạn trùng ≥ 80% `do_dai_giay` (hoặc người xem hết ≥ 1 video) | 4.931 cặp `(ma_hv, video)` hợp lệ · 584 người có mở video (`≥ 06/10`) | **Outcome** |
+| 3. Tỷ lệ quay lại (`≥ 2 ngày`) | **67,9%** *(400 người)* | Số học viên có hoạt động ở ≥ 2 ngày dương lịch khác nhau (cao hơn mức 55,5% nếu đếm `session_started >= 2`) | 589 người hoạt động khung chung `≥ 06/10` | **Outcome** |
+| 4. Tự gõ hỏi/đáp Trợ giảng AI | **29,7%** *(175 người)* | Số học viên gửi ≥ 1 tin **tự viết** (đã loại **526/1.636 = 32,2%** tin bấm nút tự điền `bam_nut`; nếu tính cả bấm nút là 205/589 = 34,8%) | 589 người hoạt động khung chung `≥ 06/10` | Output |
+| 5. Viết Sổ hiểu bài (`≥ 1 ý`) | **8,0%** *(25 người)* | Số học viên viết ≥ 1 ý chính trong `07_notebook_entries.csv` (trong đó **16/25 = 64,0%** sửa & nhờ Snoop nhận xét ≥ 2 lần; mở tab là 113/314 = 36,0%) | 314 người hoạt động từ ngày ra mắt `17/11/2026` | **Outcome** |
+| 6. Tỷ lệ Học chủ động (Pro user) | **8,7%** *(51 người)* | Học viên hoạt động ≥ 4 ngày VÀ (tự viết ≥ 5 tin AI hoặc viết ≥ 2 ý Sổ hiểu bài) | 589 người hoạt động khung chung `≥ 06/10` | **Outcome** |
 
 ### B. Theo tính năng
-- **Video:**
-- **Trợ giảng AI:**
-- **Sổ hiểu bài:**
+- **Video (đường bỏ dở 0–100% trên 4.931 cặp):** Tụt dốc mạnh nhất ngay trong **10% đầu tiên** — từ 100,0% (4.931 cặp) rơi thẳng xuống **53,2%** (2.622 cặp). Tuy nhiên, một khi đã vượt qua mốc 10%, đường cong gần như phẳng: **79,9%** số cặp qua 10% (`2.095 / 2.622`) xem trọn tới ≥ 80% (và 37,5% đạt 100%).
+- **Trợ giảng AI (scatter theo vị trí video & `ngay_hoc`, khung `≥ 06/10`, 1.636 tin):** Đã tách rõ **526 tin bấm nút (32,2%)** và **1.110 tin tự viết (67,8%)** (`1.446 question`, `167 reply`, `23 mention`). Tin nhắn tập trung dày nhất ở `ngay_hoc 1` (496 tin), `4` (208), `3` (176), `2` (140), `5` (124); vị trí hỏi dồn ở phút thứ 1–5 của video (**trung vị 166 giây**, Q1 = 81s, Q3 = 210s; 903/1.321 tin có tọa độ rơi vào khoảng 60–300 giây). *(Lưu ý: sẽ đối chiếu thêm phân bố nhãn A/B sau khi Hiếu hoàn tất Chặng 3).*
+- **Sổ hiểu bài (theo ngày từ `17/11` đến `30/11`):** Số người mở tab duy trì 4–11 người/ngày và tăng vọt ngày `27/11` (**45 người mở**, 9 người nhờ nhận xét, 7 người viết lại ≥ 2 lần). Tổng cộng 113 người mở tab nhưng chỉ **25 người viết (22,1% chuyển đổi từ mở sang viết)**; điểm sáng là **16/25 người viết (64,0%)** đã chỉnh sửa và nhờ Snoop nhận xét từ 2 lần trở lên (tổng 101 ý, 5 lượt ôn tập `on_tap`).
 
 ### C. Phân nhóm người dùng (điền ở Chặng 4)
+Chia 589 người hoạt động khung chung `≥ 06/10` thành 3 nhóm: **Ghé qua** (283 người – 48,0%), **Học đều** (255 người – 43,3%), và **Học chủ động / Pro user** (51 người – 8,7%). Chi tiết ngưỡng, so sánh 3 tính năng và chân dung 4 Pro user trình bày tại `work/4-segments.md` và biểu đồ **C1–C2** trên `dashboard/dashboard.png`.
 
 ### Ba insight
 
 | # | Điều thấy (có số) | Vì sao có thể như vậy | Nên làm gì hoặc kiểm gì tiếp |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
+| 1 | **46,8% lượt mở video rơi rụng ngay trong 10% đầu** (4.931 → 2.622 cặp), nhưng **79,9% số lượt qua mốc 10% xem hết ≥ 80%** (2.095/2.622). | Nhiều học viên mở video để kiểm tra bài/tìm đoạn cần xem hoặc bị mất tập trung ngay đầu bài; khi đã thực sự vào mạch giảng thì nội dung đủ gọn (3–5 phút) để xem trọn. | Tối ưu 30 giây mở đầu video (nêu rõ mục tiêu bài & câu hỏi dẫn) và kiểm tra xem nhóm rơi 0–10% có phải do mở trên điện thoại hay chỉ bấm lướt mục lục. |
+| 2 | **32,2% tin nhắn AI trong khung `≥ 06/10` (526/1.636 tin) là tin bấm nút tự điền**, và tin tự hỏi dồn vào đoạn giữa video (60–300s, trung vị 166s) ở các ngày đầu (`ngay_hoc 1–5`). | Nút bấm giải thích slide/câu sai giúp giảm rào cản bắt đầu, nhưng nếu đếm chung sẽ làm ảo hóa mức độ chủ động; điểm nghẽn kiến thức tập trung mạnh ở các bài nền tảng đầu khoá. | Luôn tách riêng tin `bam_nut` trên dashboard; rà soát lại các slide ở mốc 1–5 phút của `ngay_hoc 1–4` để làm rõ ví dụ ngay trong bài giảng. |
+| 3 | **Sổ hiểu bài có tỷ lệ chuyển đổi mở → viết thấp (25/113 = 22,1%, tương đương 8,0% trên 314 người hoạt động từ 17/11)**, nhưng **64,0% người đã viết (16/25) sửa lại và nhờ Snoop nhận xét ≥ 2 lần**. | Người học ngại bắt đầu từ ô trống ("blank page friction") hoặc chưa hiểu rõ lợi ích khi vừa ra mắt; nhưng khi đã viết thử và nhận phản hồi chi tiết từ Snoop thì họ thấy hữu ích và chủ động cải thiện câu trả lời. | Thêm gợi ý khung ý ngắn (prompt starter) ngay trong tab Sổ hiểu bài và nhắc mở sổ ngay khi vừa xem hết video (`video_ended`) thay vì để tab bị động. |
 
 Giả thuyết ở Bước 1 được kiểm: đúng, sai, hay chưa đủ data?
